@@ -1,0 +1,24 @@
+# Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Data artifacts
+/data/interim/
+/data/processed/
+/data/raw/
+
+# Model outputs
+/models/
+
+# NLP resources
+nltk_data/
+
+# Misc
+*.log
